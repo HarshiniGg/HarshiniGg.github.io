@@ -1,0 +1,950 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Naga Harshini | Software Engineer</title>
+
+    <meta name="description"
+          content="Portfolio of Naga Harshini - Software Engineer, Backend Developer and AI/ML Enthusiast">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #0b1120;
+            color: #e5e7eb;
+            line-height: 1.6;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1150px;
+            margin: auto;
+        }
+
+        /* NAVBAR */
+
+        nav {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: rgba(11, 17, 32, 0.95);
+            border-bottom: 1px solid #1f2937;
+            backdrop-filter: blur(10px);
+        }
+
+        .nav-container {
+            height: 70px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            font-size: 22px;
+            font-weight: bold;
+            color: #60a5fa;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 25px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: #d1d5db;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #60a5fa;
+        }
+
+        /* HERO */
+
+        .hero {
+            min-height: 90vh;
+            display: flex;
+            align-items: center;
+            padding: 80px 0;
+        }
+
+        .hero-content {
+            max-width: 850px;
+        }
+
+        .hello {
+            color: #60a5fa;
+            font-size: 18px;
+            margin-bottom: 15px;
+            font-weight: bold;
+        }
+
+        .hero h1 {
+            font-size: clamp(42px, 7vw, 72px);
+            line-height: 1.1;
+            margin-bottom: 15px;
+            color: #f9fafb;
+        }
+
+        .hero h2 {
+            font-size: clamp(24px, 4vw, 38px);
+            color: #9ca3af;
+            margin-bottom: 25px;
+        }
+
+        .hero p {
+            max-width: 750px;
+            color: #cbd5e1;
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 22px;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn-primary {
+            background: #2563eb;
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background: #1d4ed8;
+            transform: translateY(-2px);
+        }
+
+        .btn-outline {
+            border: 1px solid #475569;
+            color: #e5e7eb;
+        }
+
+        .btn-outline:hover {
+            border-color: #60a5fa;
+            color: #60a5fa;
+            transform: translateY(-2px);
+        }
+
+        /* SECTIONS */
+
+        section {
+            padding: 90px 0;
+        }
+
+        .section-title {
+            font-size: 34px;
+            margin-bottom: 15px;
+            color: #f9fafb;
+        }
+
+        .section-title span {
+            color: #60a5fa;
+        }
+
+        .section-subtitle {
+            color: #94a3b8;
+            margin-bottom: 40px;
+        }
+
+        /* ABOUT */
+
+        .about-text {
+            max-width: 850px;
+            color: #cbd5e1;
+            font-size: 17px;
+        }
+
+        /* SKILLS */
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .skill-card {
+            background: #111827;
+            border: 1px solid #1f2937;
+            border-radius: 12px;
+            padding: 25px;
+            transition: 0.3s;
+        }
+
+        .skill-card:hover {
+            transform: translateY(-5px);
+            border-color: #3b82f6;
+        }
+
+        .skill-card h3 {
+            color: #60a5fa;
+            margin-bottom: 12px;
+        }
+
+        .skill-card p {
+            color: #cbd5e1;
+            font-size: 15px;
+        }
+
+        /* EXPERIENCE */
+
+        .timeline {
+            border-left: 2px solid #2563eb;
+            padding-left: 30px;
+            max-width: 900px;
+        }
+
+        .timeline-item {
+            margin-bottom: 40px;
+            position: relative;
+        }
+
+        .timeline-item::before {
+            content: "";
+            position: absolute;
+            left: -39px;
+            top: 5px;
+            width: 14px;
+            height: 14px;
+            background: #2563eb;
+            border-radius: 50%;
+        }
+
+        .timeline-item h3 {
+            color: #f9fafb;
+            font-size: 22px;
+        }
+
+        .timeline-item .company {
+            color: #60a5fa;
+            font-weight: bold;
+            margin: 5px 0;
+        }
+
+        .timeline-item .date {
+            color: #94a3b8;
+            font-size: 14px;
+            margin-bottom: 12px;
+        }
+
+        .timeline-item ul {
+            padding-left: 20px;
+            color: #cbd5e1;
+        }
+
+        /* PROJECTS */
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .project-card {
+            background: #111827;
+            border: 1px solid #1f2937;
+            border-radius: 14px;
+            padding: 28px;
+            transition: 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-6px);
+            border-color: #3b82f6;
+        }
+
+        .project-number {
+            color: #60a5fa;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .project-card h3 {
+            font-size: 23px;
+            margin: 8px 0 12px;
+            color: #f9fafb;
+        }
+
+        .project-card p {
+            color: #cbd5e1;
+            margin-bottom: 18px;
+        }
+
+        .tech {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .tech span {
+            background: #1e293b;
+            color: #93c5fd;
+            padding: 5px 10px;
+            border-radius: 20px;
+            font-size: 12px;
+        }
+
+        /* EDUCATION */
+
+        .education-card {
+            background: #111827;
+            border: 1px solid #1f2937;
+            border-radius: 12px;
+            padding: 25px;
+            max-width: 850px;
+            margin-bottom: 20px;
+        }
+
+        .education-card h3 {
+            color: #f9fafb;
+            margin-bottom: 5px;
+        }
+
+        .education-card .institution {
+            color: #60a5fa;
+            font-weight: bold;
+        }
+
+        .education-card p {
+            color: #94a3b8;
+            margin-top: 6px;
+        }
+
+        /* CERTIFICATIONS */
+
+        .cert-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .cert-card {
+            padding: 22px;
+            background: #111827;
+            border: 1px solid #1f2937;
+            border-radius: 12px;
+        }
+
+        .cert-card h3 {
+            color: #f9fafb;
+            margin-bottom: 8px;
+        }
+
+        .cert-card p {
+            color: #94a3b8;
+        }
+
+        /* CONTACT */
+
+        .contact-box {
+            text-align: center;
+            max-width: 750px;
+            margin: auto;
+        }
+
+        .contact-box p {
+            color: #cbd5e1;
+            margin-bottom: 25px;
+        }
+
+        .contact-links {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        /* FOOTER */
+
+        footer {
+            border-top: 1px solid #1f2937;
+            padding: 25px 0;
+            text-align: center;
+            color: #64748b;
+            font-size: 14px;
+        }
+
+        /* MOBILE */
+
+        @media (max-width: 700px) {
+
+            .nav-container {
+                height: auto;
+                padding: 15px 0;
+                flex-direction: column;
+                gap: 12px;
+            }
+
+            .nav-links {
+                gap: 12px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .hero {
+                min-height: auto;
+                padding: 80px 0;
+            }
+
+            section {
+                padding: 65px 0;
+            }
+
+            .hero p {
+                font-size: 16px;
+            }
+
+            .timeline {
+                padding-left: 20px;
+            }
+
+            .timeline-item::before {
+                left: -29px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<nav>
+    <div class="container nav-container">
+
+        <div class="logo">Harshini.</div>
+
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+    </div>
+</nav>
+
+
+<!-- HERO -->
+
+<section class="hero">
+
+    <div class="container hero-content">
+
+        <div class="hello">Hello, I'm</div>
+
+        <h1>Naga Harshini Gotlur</h1>
+
+        <h2>Software Engineer | Backend Developer</h2>
+
+        <p>
+            B.Tech Computer Science and Engineering graduate with hands-on
+            experience in Java, Python, backend development, REST APIs,
+            databases, AI and Machine Learning.
+        </p>
+
+        <div class="buttons">
+
+            <a class="btn btn-primary"
+               href="#projects">
+                View My Projects
+            </a>
+
+            <a class="btn btn-outline"
+               href="mailto:harshinigotlur@gmail.com">
+                Contact Me
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ABOUT -->
+
+<section id="about">
+
+    <div class="container">
+
+        <h2 class="section-title">
+            About <span>Me</span>
+        </h2>
+
+        <p class="section-subtitle">
+            A little about my background and interests
+        </p>
+
+        <p class="about-text">
+            I am a Computer Science and Engineering graduate passionate
+            about software development, backend engineering and
+            Artificial Intelligence. I enjoy building practical
+            applications and solving technical problems using modern
+            technologies.
+
+            <br><br>
+
+            During my internship and academic projects, I worked with
+            Java, Python, Flask, REST APIs, SQL, MongoDB, TensorFlow,
+            OpenCV, Android development and Generative AI.
+
+            <br><br>
+
+            I am currently looking for an entry-level opportunity as a
+            Software Engineer, Java Developer, Backend Developer or
+            AI Engineer where I can contribute to real-world projects
+            and continue growing my technical skills.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- SKILLS -->
+
+<section id="skills">
+
+    <div class="container">
+
+        <h2 class="section-title">
+            Technical <span>Skills</span>
+        </h2>
+
+        <p class="section-subtitle">
+            Technologies and concepts I work with
+        </p>
+
+        <div class="skills-grid">
+
+            <div class="skill-card">
+                <h3>Programming</h3>
+                <p>
+                    Java, Python, C++, Kotlin
+                </p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Core CS</h3>
+                <p>
+                    Object-Oriented Programming,
+                    Data Structures, Algorithms,
+                    Problem Solving
+                </p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Backend</h3>
+                <p>
+                    Flask, REST APIs, JSON,
+                    API Integration
+                </p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Databases</h3>
+                <p>
+                    MySQL, MongoDB
+                </p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Web Development</h3>
+                <p>
+                    HTML, CSS, JavaScript, React
+                </p>
+            </div>
+
+            <div class="skill-card">
+                <h3>AI & Machine Learning</h3>
+                <p>
+                    TensorFlow, OpenCV,
+                    Scikit-learn, MobileNetV2,
+                    Generative AI, RAG
+                </p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Tools</h3>
+                <p>
+                    Git, GitHub, VS Code
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- EXPERIENCE -->
+
+<section id="experience">
+
+    <div class="container">
+
+        <h2 class="section-title">
+            My <span>Experience</span>
+        </h2>
+
+        <p class="section-subtitle">
+            Internship experience
+        </p>
+
+        <div class="timeline">
+
+            <div class="timeline-item">
+
+                <h3>Machine Learning & AI Intern</h3>
+
+                <div class="company">
+                    Digital Space Booking Pvt. Ltd.
+                </div>
+
+                <div class="date">
+                    February 2026 – May 2026
+                </div>
+
+                <ul>
+
+                    <li>
+                        Developed Python and Flask applications
+                        and REST APIs for AI-powered solutions.
+                    </li>
+
+                    <li>
+                        Built image classification solutions using
+                        TensorFlow, MobileNetV2 and OpenCV.
+                    </li>
+
+                    <li>
+                        Worked on data preprocessing, model
+                        development, testing and debugging.
+                    </li>
+
+                    <li>
+                        Used Git and GitHub for version control
+                        and project collaboration.
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PROJECTS -->
+
+<section id="projects">
+
+    <div class="container">
+
+        <h2 class="section-title">
+            Featured <span>Projects</span>
+        </h2>
+
+        <p class="section-subtitle">
+            Some of the projects I have worked on
+        </p>
+
+        <div class="projects-grid">
+
+
+            <!-- PROJECT 1 -->
+
+            <div class="project-card">
+
+                <div class="project-number">
+                    PROJECT 01
+                </div>
+
+                <h3>SafeHer</h3>
+
+                <p>
+                    A women’s safety and smart navigation
+                    application designed to help users identify
+                    safer routes and unsafe areas using location
+                    and safety data.
+                </p>
+
+                <div class="tech">
+
+                    <span>Kotlin</span>
+                    <span>Android</span>
+                    <span>Flask</span>
+                    <span>MongoDB</span>
+                    <span>REST APIs</span>
+                    <span>GPS</span>
+
+                </div>
+
+            </div>
+
+
+            <!-- PROJECT 2 -->
+
+            <div class="project-card">
+
+                <div class="project-number">
+                    PROJECT 02
+                </div>
+
+                <h3>ExplainGen</h3>
+
+                <p>
+                    An AI-powered learning assistant that uses
+                    Generative AI and Retrieval-Augmented Generation
+                    to help users understand and interact with
+                    learning documents.
+                </p>
+
+                <div class="tech">
+
+                    <span>Python</span>
+                    <span>Flask</span>
+                    <span>React</span>
+                    <span>RAG</span>
+                    <span>Pinecone</span>
+                    <span>Generative AI</span>
+
+                </div>
+
+            </div>
+
+
+            <!-- PROJECT 3 -->
+
+            <div class="project-card">
+
+                <div class="project-number">
+                    PROJECT 03
+                </div>
+
+                <h3>Lemon AI</h3>
+
+                <p>
+                    An AI-based lemon quality analysis solution
+                    using image classification to identify
+                    different lemon conditions from uploaded
+                    images.
+                </p>
+
+                <div class="tech">
+
+                    <span>Python</span>
+                    <span>TensorFlow</span>
+                    <span>MobileNetV2</span>
+                    <span>OpenCV</span>
+                    <span>Streamlit</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- EDUCATION -->
+
+<section id="education">
+
+    <div class="container">
+
+        <h2 class="section-title">
+            <span>Education</span>
+        </h2>
+
+        <p class="section-subtitle">
+            Academic background
+        </p>
+
+
+        <div class="education-card">
+
+            <h3>
+                Bachelor of Technology – Computer Science and Engineering
+            </h3>
+
+            <div class="institution">
+                Dayananda Sagar University
+            </div>
+
+            <p>
+                August 2022 – May 2026
+            </p>
+
+            <p>
+                CGPA: 7.41 / 10
+            </p>
+
+        </div>
+
+
+        <div class="education-card">
+
+            <h3>Intermediate</h3>
+
+            <p>
+                Percentage: 83.8%
+            </p>
+
+        </div>
+
+
+        <div class="education-card">
+
+            <h3>SSC</h3>
+
+            <p>
+                Percentage: 100%
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CERTIFICATIONS -->
+
+<section>
+
+    <div class="container">
+
+        <h2 class="section-title">
+            <span>Certifications</span>
+        </h2>
+
+        <p class="section-subtitle">
+            Professional learning
+        </p>
+
+        <div class="cert-list">
+
+            <div class="cert-card">
+
+                <h3>
+                    Career Edge
+                </h3>
+
+                <p>
+                    TCS iON
+                </p>
+
+            </div>
+
+
+            <div class="cert-card">
+
+                <h3>
+                    Linux Bash Scripting
+                </h3>
+
+                <p>
+                    Infosys Springboard
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+    <div class="container contact-box">
+
+        <h2 class="section-title">
+            Let's <span>Connect</span>
+        </h2>
+
+        <p>
+            I am actively looking for opportunities in Software
+            Development, Backend Development, Java Development
+            and AI Engineering.
+        </p>
+
+        <div class="contact-links">
+
+            <a class="btn btn-primary"
+               href="mailto:harshinigotlur@gmail.com">
+                Email Me
+            </a>
+
+            <a class="btn btn-outline"
+               href="https://www.linkedin.com/in/gotlur-naga-harshini-44a46935a/"
+               target="_blank">
+                LinkedIn
+            </a>
+
+            <a class="btn btn-outline"
+               href="https://github.com/HarshiniGg"
+               target="_blank">
+                GitHub
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <div class="container">
+
+        © 2026 Naga Harshini Gotlur.
+        Built with HTML & CSS.
+
+    </div>
+
+</footer>
+
+</body>
+</html>
